@@ -1,12 +1,14 @@
-# PC Helper by Alireza
+# PC Tuned
 
-<img src="img/pc-helper-robot.png" width="96" align="right" alt="PC Helper robot icon">
+*Keep your PC in tune.*  ·  by **Alireza Rajabi (AR)**
+
+<img src="img/pc-helper-robot.png" width="96" align="right" alt="PC Tuned robot icon">
 
 **A friendly Windows app that checks, cleans and speeds up a PC in one click — safely and reversibly.**
 It greets you by name, shows a health score, and does the boring maintenance work that people usually
 do one step at a time.
 
-**[Download for Windows →](download/PC-Helper-by-Alireza-Setup.zip)** · Windows 10 and 11 · Free · No ads · Works offline
+**[Download for Windows →](download/PC-Tuned-Setup.zip)** · Windows 10 and 11 · Free · No ads · Works offline
 
 ## Why I built it
 
@@ -36,7 +38,7 @@ the useful work, explains what it did with real numbers, and never touches perso
 
 ## Safety first
 
-PC Helper **never** touches Documents, Desktop, Downloads, Pictures, OneDrive, browser passwords or cookies,
+PC Tuned **never** touches Documents, Desktop, Downloads, Pictures, OneDrive, browser passwords or cookies,
 the `WindowsImageBackup` folder, external drives, BitLocker, Defender, Firewall, Windows Update settings,
 BCD/EFI or recovery partitions. It never turns off the page file, never defragments an SSD,
 and never "cleans" Windows' memory cache (that cache makes a PC faster). A drive that holds a Windows backup
@@ -85,12 +87,12 @@ function Fit-Contrast([string]$fg, [string]$bg, [string]$toward, [double]$min) {
 
 ## Install
 
-1. Download **[PC-Helper-by-Alireza-Setup.zip](download/PC-Helper-by-Alireza-Setup.zip)** and open it.
-2. Run **Install PC Helper by Alireza** and click **Yes** once.
+1. Download **[PC-Tuned-Setup.zip](download/PC-Tuned-Setup.zip)** and open it.
+2. Run **Install PC Tuned** and click **Yes** once.
 3. The app opens, and its icon is on your Desktop and in the Start menu.
 
 The installer isn't code-signed yet, so Windows may show "Windows protected your PC" the first time:
-choose **More info → Run anyway**. To remove it, use **Uninstall PC Helper** in the Start menu or in Settings.
+choose **More info → Run anyway**. To remove it, use **Uninstall PC Tuned** in the Start menu or in Settings.
 
 ---
 
