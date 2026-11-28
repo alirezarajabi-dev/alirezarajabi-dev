@@ -26,7 +26,7 @@ the useful work, explains what it did with real numbers, and never touches perso
 - **Startup apps** — on/off switches with the RAM each app is using; apps that are safe to turn off are marked
 - **Memory and power** — the heaviest apps with honest advice for each (keep, safe to close, or turn off at startup), closed politely so they can offer to save, Power Mode,
   and a read-only view of virtual memory
-- **USB format** — makes a USB stick FAT32 + MBR for copiers, printers, cars and TVs
+- **USB format** — FAT32 for copiers, printers, cars and TVs; exFAT for big files, cameras and Mac; NTFS for Windows and backups. A drive with files on it needs its letter typed before it can be erased
 - **Health check** — Defender, Firewall, BitLocker, Recovery Environment, system backup, SSD health,
   TRIM, battery health and last update, plus Windows' own DISM and SFC repair
 - **Big files** — finds the largest files in your folders or on any drive (D:, USB…); it never deletes them
