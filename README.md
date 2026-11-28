@@ -18,7 +18,7 @@ right reference, preparing the next step and keeping a clear record of the resul
 3. **[Bizkonic Tools](https://github.com/alirezarajabi-dev/bk-tools)** — Six browser tools for everyday developer and freelance tasks. [Open app](https://alirezarajabi-dev.github.io/bk-tools/)
 4. **[Bizkonic Forms](https://github.com/alirezarajabi-dev/field-report)** — A guided way to record a service visit and prepare a clear report. [Open app](https://alirezarajabi-dev.github.io/field-report/)
 5. **[Aloud · روزنگار](projects/aloud/)** — A private, bilingual voice journal: speak your day and it becomes a page in your notebook. [Open app](https://aloud.alirezarajabi.com/)
-6. **[PC Tuned](projects/pc-helper/)** — Keep your PC in tune: a friendly Windows app that checks, cleans and speeds up a PC in one click, safely and reversibly. [Download for Windows](projects/pc-helper/download/PC-Tuned-Setup.zip)
+6. **[PC Tuned](https://github.com/alirezarajabi-dev/pc-tuned)** — Keep your PC in tune: a friendly Windows app that checks, cleans and speeds up a PC in one click, safely and reversibly. [Download for Windows](https://github.com/alirezarajabi-dev/pc-tuned/raw/main/download/PC-Tuned-Setup.zip)
 
 ---
 
