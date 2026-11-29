@@ -1,6 +1,6 @@
 # AR brand notes: the "Tuned" family
 
-Reference for anyone (Alireza, Claude, Codex) building or publishing an AR project.
+Reference for building or publishing an AR project.
 Follow this so every app and every page looks and sounds like one family.
 
 ## Maker
