@@ -2,7 +2,7 @@
 
 Prepared on 29 October 2026 for Alireza Rajabi's GitHub profile.
 
-- Visual reference: https://alirezarajabi.com/ — the selected Turquoise theme.
+- Visual reference: https://alirezarajabi.com/ (the selected Turquoise theme).
 - Original wordmark: https://alirezarajabi.com/assets/wordmark-clear-vector.svg
   The SVG paths and their colors are preserved. Only the display viewport is fitted.
 - Typography: Cormorant Garamond and Manrope, from the site's existing font files.

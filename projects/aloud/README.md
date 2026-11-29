@@ -1,10 +1,11 @@
-# Aloud · روزنگار
+# Aloud (روزنگار)
 
 **A private voice journal that works like a real notebook.**
 You speak your day, give it a title, and it becomes a page in your notebook.
 The recordings stay on your phone; nothing is uploaded.
 
-**[Open the app →](https://aloud.alirezarajabi.com/)** · Works in any phone browser · Add it to the Home Screen to use it like an app
+**[Open the app](https://aloud.alirezarajabi.com/)**
+It works in any phone browser. Add it to your Home Screen to use it like an app.
 
 <p>
   <img src="img/home-en.jpg" width="230" alt="Aloud home screen in English">
@@ -29,7 +30,7 @@ with dates I understand, in both of my languages.
 - **A line for today**: the cover opens with an animated book and a hopeful daily line, read aloud
 - **Imports an old archive**: brings in years of recordings from folders or zip files, dated automatically
 - **Backup and restore** to a single file, so moving to a new phone is one step
-- **Small files, clear voice**: mono speech encoding at about 14–21 MB per hour
+- **Small files, clear voice**: mono speech encoding at about 14 to 21 MB per hour
 - **Works offline** after the first visit
 
 ## How it is built
@@ -100,7 +101,7 @@ const line1 = fmtCal(now, main, { weekday: 'long' }) + '، ' +
 
 ```js
 const stream = await navigator.mediaDevices.getUserMedia({ audio: { channelCount: 1 } });
-const bits = /opus|webm/.test(mime) ? 32000 : 48000; // ~14–21 MB per hour
+const bits = /opus|webm/.test(mime) ? 32000 : 48000; // about 14 to 21 MB per hour
 this.mr = new MediaRecorder(stream, { mimeType: mime, audioBitsPerSecond: bits });
 ```
 

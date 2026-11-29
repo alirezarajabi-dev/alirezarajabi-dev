@@ -1,13 +1,13 @@
-# AR brand notes — the "Tuned" family
+# AR brand notes: the "Tuned" family
 
 Reference for anyone (Alireza, Claude, Codex) building or publishing an AR project.
 Follow this so every app and every page looks and sounds like one family.
 
 ## Maker
-- **Brand:** AR — Alireza Rajabi
+- **Brand:** AR (Alireza Rajabi)
 - **Sign-off (always visible on the main screen, not only in About):** `Made with ❤ by Alireza Rajabi`
 - **Contact:** support@bizkonic.com
-- **Website:** https://alirezarajabi.com (Netlify; DNS at GoDaddy — never change DNS for a new project)
+- **Website:** https://alirezarajabi.com (Netlify, with DNS at GoDaddy. Never change DNS for a new project.)
 
 ## The family
 | App | Tagline | Main color | Status |
@@ -19,9 +19,9 @@ Follow this so every app and every page looks and sounds like one family.
 Each app has its own main color so it is recognised at a glance, and shares everything else.
 
 ## Colors (from alirezarajabi.com)
-- Deep forest `#142C2B` — dark backgrounds, splash screen
-- Cream `#F7F4EE` — light backgrounds, text on dark
-- Copper `#DDA77D` — highlights, thin frames, progress bars
+- Deep forest `#142C2B` for dark backgrounds, splash screen
+- Cream `#F7F4EE` for light backgrounds, text on dark
+- Copper `#DDA77D` for highlights, thin frames, progress bars
 - Status: OK `#3DDC97`, Warning `#FFB547`, Problem `#FF6B6B` (auto-adjusted for contrast)
 - Every text color must pass WCAG 4.5:1 contrast (apps use a built-in contrast engine)
 
@@ -30,13 +30,13 @@ Each app has its own main color so it is recognised at a glance, and shares ever
 - **Apps:** Ink Free / Segoe Print for titles, menu and big numbers (friendly); Segoe UI for body text
 
 ## Look & feel
-- Website: minimal, editorial; small UPPERCASE label → big heading with an *italic* word → short text
+- Website: minimal, editorial; a small UPPERCASE label, then a big heading with an *italic* word, then short text
 - Apps: left sidebar with the AR logo in a slowly rotating gradient frame; robot mascot (blinks, winks, shows a mood)
 - Light / Dark switch + 8 color dots at the bottom-left of every app
-- Something must always move while the app works (splash with moving bar, spinning ring, flowing dots) — never a frozen screen
+- Something must always move while the app works (splash with moving bar, spinning ring, flowing dots). Never a frozen screen.
 
 ## Voice
-- The app speaks for itself: "Good morning, Sara 👋" — name read from Windows. Never "I'm Alireza".
+- The app speaks for itself: "Good morning, Sara 👋", with the name read from Windows. Never "I'm Alireza".
 - Plain English, short sentences, no jargon. Say what happened and what to do.
 - Never claim a speed-up without measuring it.
 
