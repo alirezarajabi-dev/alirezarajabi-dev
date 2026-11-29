@@ -19,6 +19,7 @@ right reference, preparing the next step and keeping a clear record of the resul
 4. **[Bizkonic Forms](https://github.com/alirezarajabi-dev/field-report)** — A guided way to record a service visit and prepare a clear report. [Open app](https://alirezarajabi-dev.github.io/field-report/)
 5. **[Aloud · روزنگار](projects/aloud/)** — A private, bilingual voice journal: speak your day and it becomes a page in your notebook. [Open app](https://aloud.alirezarajabi.com/)
 6. **[PC Tuned](https://github.com/alirezarajabi-dev/pc-tuned)** — Keep your PC in tune: a friendly Windows app that checks, cleans and speeds up a PC in one click, safely and reversibly. [Download for Windows](https://github.com/alirezarajabi-dev/pc-tuned/raw/main/download/PC-Tuned-Setup.zip)
+7. **[Net Tuned](https://github.com/alirezarajabi-dev/net-tuned)** — Find out what's wrong with your internet: a friendly Windows app that checks Wi-Fi, router and internet step by step and explains the fix in plain words. [Download for Windows](https://github.com/alirezarajabi-dev/net-tuned/raw/main/download/Net-Tuned-Setup.zip)
 
 ---
 
