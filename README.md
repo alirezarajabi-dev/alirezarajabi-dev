@@ -1,7 +1,7 @@
 <a href="https://alirezarajabi.com/">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/intro-mobile.svg">
-    <img src="assets/intro-desktop.svg" alt="Alireza Rajabi — My work. My projects. My point of view. Practical tools, shaped by real technical work." width="100%">
+    <img src="assets/intro-desktop.svg" alt="Alireza Rajabi. My work. My projects. My point of view. Practical tools, shaped by real technical work." width="100%">
   </picture>
 </a>
 
@@ -13,14 +13,14 @@ right reference, preparing the next step and keeping a clear record of the resul
 
 ### What I'm working on
 
-1. **[Bizkonic](https://github.com/alirezarajabi-dev/bizkonic)** — Model-specific printer service references, organized for use in the field. [Website](https://bizkonic.com/)
-2. **[Bizkonic Command-Desk](https://github.com/alirezarajabi-dev/command-desk)** — Command lookup, network references and SMTP guides. [Open app](https://alirezarajabi-dev.github.io/command-desk/)
-3. **[Bizkonic Tools](https://github.com/alirezarajabi-dev/bk-tools)** — Six browser tools for everyday developer and freelance tasks. [Open app](https://alirezarajabi-dev.github.io/bk-tools/)
-4. **[Bizkonic Forms](https://github.com/alirezarajabi-dev/field-report)** — A guided way to record a service visit and prepare a clear report. [Open app](https://alirezarajabi-dev.github.io/field-report/)
-5. **[Aloud · روزنگار](projects/aloud/)** — A private, bilingual voice journal: speak your day and it becomes a page in your notebook. [Open app](https://aloud.alirezarajabi.com/)
-6. **[PC Tuned](https://github.com/alirezarajabi-dev/pc-tuned)** — Keep your PC in tune: a friendly Windows app that checks, cleans and speeds up a PC in one click, safely and reversibly. [Download for Windows](https://github.com/alirezarajabi-dev/pc-tuned/raw/main/download/PC-Tuned-Setup.zip)
-7. **[Net Tuned](https://github.com/alirezarajabi-dev/net-tuned)** — Find out what's wrong with your internet: a friendly Windows app that checks Wi-Fi, router and internet step by step and explains the fix in plain words. [Download for Windows](https://github.com/alirezarajabi-dev/net-tuned/raw/main/download/Net-Tuned-Setup.zip)
+1. **[Bizkonic](https://github.com/alirezarajabi-dev/bizkonic)**: Model-specific printer service references, organized for use in the field. [Website](https://bizkonic.com/)
+2. **[Bizkonic Command-Desk](https://github.com/alirezarajabi-dev/command-desk)**: Command lookup, network references and SMTP guides. [Open app](https://alirezarajabi-dev.github.io/command-desk/)
+3. **[Bizkonic Tools](https://github.com/alirezarajabi-dev/bk-tools)**: Six browser tools for everyday developer and freelance tasks. [Open app](https://alirezarajabi-dev.github.io/bk-tools/)
+4. **[Bizkonic Forms](https://github.com/alirezarajabi-dev/field-report)**: A guided way to record a service visit and prepare a clear report. [Open app](https://alirezarajabi-dev.github.io/field-report/)
+5. **[Aloud (روزنگار)](projects/aloud/)**: A private, bilingual voice journal. Speak about your day and it becomes a page in your notebook. [Open app](https://aloud.alirezarajabi.com/)
+6. **[PC Tuned](https://github.com/alirezarajabi-dev/pc-tuned)**: Keep your PC in tune. A friendly Windows app that checks, cleans and speeds up a PC with one click, safely, and every change can be undone. [Download for Windows](https://github.com/alirezarajabi-dev/pc-tuned/raw/main/download/PC-Tuned-Setup.zip)
+7. **[Net Tuned](https://github.com/alirezarajabi-dev/net-tuned)**: Find out what's wrong with your internet. A friendly Windows app that checks your Wi-Fi, router and internet step by step and explains the fix in plain words. [Download for Windows](https://github.com/alirezarajabi-dev/net-tuned/raw/main/download/Net-Tuned-Setup.zip)
 
 ---
 
-**[My website](https://alirezarajabi.com/)** · **[Connect on LinkedIn](https://www.linkedin.com/in/alireza-rajabi-04641040/)**
+**[My website](https://alirezarajabi.com/)** &nbsp;&nbsp; **[Connect on LinkedIn](https://www.linkedin.com/in/alireza-rajabi-04641040/)**
