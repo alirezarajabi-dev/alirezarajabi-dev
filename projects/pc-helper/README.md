@@ -8,7 +8,7 @@
 It greets you by name, shows a health score, and does the boring maintenance work that people usually
 do one step at a time.
 
-**[Download for Windows →](download/PC-Tuned-Setup.zip)** · Windows 10 and 11 · Free · No ads · Works offline
+**[Download for Windows →](download/PC-Tuned-Setup.zip)** · version 6.7 · Windows 10 and 11 · Free · No ads · Works offline
 
 ## Why I built it
 
