@@ -20,6 +20,8 @@ right reference, preparing the next step and keeping a clear record of the resul
 5. **[Aloud (روزنگار)](projects/aloud/)**: A private, bilingual voice journal. Speak about your day and it becomes a page in your notebook. [Open app](https://aloud.alirezarajabi.com/)
 6. **[PC Tuned](https://github.com/alirezarajabi-dev/pc-tuned)**: Keep your PC in tune. A friendly Windows app that checks, cleans and speeds up a PC with one click, safely, and every change can be undone. [Download for Windows](https://github.com/alirezarajabi-dev/pc-tuned/raw/main/download/PC-Tuned-Setup.zip)
 7. **[Net Tuned](https://github.com/alirezarajabi-dev/net-tuned)**: Find out what's wrong with your internet. A friendly Windows app that checks your Wi-Fi, router and internet step by step and explains the fix in plain words. [Download for Windows](https://github.com/alirezarajabi-dev/net-tuned/raw/main/download/Net-Tuned-Setup.zip)
+8. **[Print Tuned](https://alirezarajabi.com/print-tuned/)**: Get your printer working again. A friendly Windows app that follows a print from the PC to the paper, clears stuck jobs and explains the fix in plain words. [Download for Windows](https://alirezarajabi.com/print-tuned/download/Print-Tuned-Setup.zip)
+9. **[Note Tuned](https://github.com/alirezarajabi-dev/note-tuned)**: Your notes, always at hand. A quiet notes panel for Windows that waits on the edge of the screen and saves everything by itself. [Download for Windows](https://github.com/alirezarajabi-dev/note-tuned/raw/main/download/Note-Tuned-Setup.zip)
 
 ---
 
